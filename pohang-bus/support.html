@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>포항 버스 - Support</title>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포항 버스 - 고객지원</title>
 <style>
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;margin:0;background:#f5f7fb;color:#1f2937;line-height:1.65}
 .wrap{max-width:920px;margin:0 auto;padding:32px 20px 60px}
@@ -16,19 +20,59 @@ ul{padding-left:20px}
 .footer{margin-top:28px;color:#6b7280;font-size:.95rem}
 .card{background:#f7fbff;border:1px solid #dbeafe;border-radius:16px;padding:16px;margin:12px 0}
 code{background:#eef2ff;padding:2px 6px;border-radius:6px}
+.section a{overflow-wrap:anywhere}
 </style>
 </head>
 <body><div class="wrap">
-<div class="header"><h1>포항 버스 고객지원</h1><p>포항 시내·시외버스, 정류소 도착 정보, 관광지 이동 정보를 쉽고 빠르게 확인하세요.</p></div>
-<nav><a href="support.html">Support</a><a href="marketing.html">Marketing</a><a href="privacy.html">Privacy</a></nav>
-<div class="section"><h2>앱 소개</h2><p><strong>포항 버스</strong>는 포항 지역의 버스 노선, 정류소, 도착 정보, 관광지 연계 이동 정보를 제공하기 위한 앱입니다.</p>
-<ul><li>시내버스 / 시외버스 노선 확인</li><li>정류소 도착 정보 확인</li><li>관광지와 연계된 노선 탐색</li><li>관광노선 지도 및 Apple 지도 연동</li><li>즐겨찾기 저장</li></ul></div>
-<div class="section"><h2>자주 묻는 질문</h2>
-<h3>1. 도착 예정 시간이 실제와 다를 수 있나요?</h3><p>네. 제공되는 정보는 데이터 제공기관의 갱신 시점 또는 통신 환경에 따라 실제 운행 상황과 차이가 있을 수 있습니다.</p>
-<h3>2. 관광지 정보는 어떻게 보나요?</h3><p>앱의 <strong>관광지</strong> 탭에서 주요 관광지를 선택하면 연결 노선과 인근 정류소 정보를 확인할 수 있습니다.</p>
-<h3>3. 길찾기는 어떻게 하나요?</h3><p>일부 화면에서는 <strong>Apple 지도</strong> 버튼을 눌러 외부 지도 앱과 연동할 수 있습니다.</p>
-<h3>4. 즐겨찾기는 어디에 저장되나요?</h3><p>즐겨찾기 정보는 앱 사용 편의를 위해 기기 내부에 저장될 수 있습니다.</p></div>
-<div class="section"><h2>문의 방법</h2>
-<div class="card"><p>문의 이메일: <code>your-email@example.com</code></p><p class="small">실제 배포 전에는 위 이메일 주소를 운영 중인 지원 이메일로 변경하세요.</p></div>
-<p>문의 시 사용 중인 기기 모델, iOS 버전, 앱 버전, 오류가 발생한 화면을 함께 알려주시면 더 빠르게 확인할 수 있습니다.</p></div>
-<div class="footer">© 2026 DGY creative lab</div></div></body></html>
+<div class="header"><h1>포항 버스 고객지원</h1><p>버스 도착 정보, 무료 새로고침, Pro 구독과 알림에 관한 도움말입니다.</p></div>
+<nav aria-label="포항 버스"><a href="support.html">고객지원</a><a href="marketing.html">앱 소개</a><a href="privacy.html">개인정보 처리방침</a></nav>
+
+<div class="section">
+<h2>버스 정보가 실제와 다른가요?</h2>
+<p>노선 번호나 정류소 이름으로 검색한 뒤 운행 방향과 정류소 ID를 확인하세요. 같은 이름의 정류소가 길 양쪽에 있을 수 있습니다.</p>
+<p>버스 위치와 도착예정은 <a href="https://www.data.go.kr/data/15098530/openapi.do">국토교통부 TAGO</a>가 제공한 조회 시점의 정보입니다. 노선 화면의 도착 추정 시간은 앱이 계산한 값입니다. 교통 상황과 제공기관의 갱신 시점에 따라 실제와 다를 수 있습니다.</p>
+<p><strong>지난 조회</strong>가 표시되면 마지막 확인 시각과 네트워크 연결을 확인하고 잠시 후 다시 조회하세요. 도착 정보가 비어 있어도 운행이 끝났다고 단정할 수 없습니다.</p>
+<p>자주 타는 노선은 별표를 눌러 기기에 저장하세요. <strong>관광지</strong> 탭에서는 주변 정류소와 연결 노선을 찾을 수 있고, <strong>Apple 지도</strong> 버튼으로 장소를 열 수 있습니다.</p>
+</div>
+
+<div class="section">
+<h2>무료 새로고침은 하루 몇 회인가요?</h2>
+<ul>
+<li><strong>2.12.9</strong>에서는 하루 30회입니다.</li>
+<li><strong>2.13.0 설치 후</strong>에는 하루 10회입니다. 기존 무료 이용자는 업데이트 후 앱에서 한도 변경 안내를 받은 시점부터 7일이 지나고 처음 맞는 한국 시각 자정까지 하루 30회를 유지합니다.</li>
+</ul>
+<p>2.13.0에서는 직접 새로고침해 새 결과가 표시된 경우에만 횟수가 줄어듭니다. 검색, 첫 조회, 저장된 결과 확인과 실패한 요청은 차감하지 않습니다. 매일 한국 시각 자정에 초기화되며, 한도를 모두 사용해도 마지막 결과를 볼 수 있습니다.</p>
+</div>
+
+<div class="section">
+<h2>Pro 구독과 구매 복원</h2>
+<p>포항버스 Pro는 매월 자동 갱신됩니다. 결제 전 앱에 표시된 월 요금을 확인하세요. 구독 기간에는 광고 없이 수동 새로고침을 무제한으로 이용할 수 있습니다. 제공기관의 요청 제한이나 통신 장애로 조회가 지연될 수 있습니다.</p>
+<h3>결제했는데 혜택이 보이지 않아요</h3>
+<p>구매할 때 사용한 Apple 계정을 확인하세요. 2.13.0에서는 <strong>시내 → 설정(톱니바퀴) → 포항버스 Pro → 구매 복원</strong>을 선택하세요. 구매 상태를 확인하는 동안에는 다시 결제하지 마세요.</p>
+<h3>다음 결제를 중지하고 싶어요</h3>
+<p>iPhone의 <strong>설정 → 사용자 이름 → 구독 → 포항버스 Pro</strong>에서 구독을 취소하세요. 2.13.0에서는 앱의 포항버스 Pro 화면에서 <strong>구독 관리</strong>를 눌러도 됩니다. 앱 삭제만으로는 구독이 취소되지 않습니다. 자동 갱신을 꺼도 결제한 기간이 끝날 때까지 혜택은 유지됩니다.</p>
+<p><a href="https://support.apple.com/ko-kr/118428">Apple 구독 취소 안내</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 표준 이용약관</a></p>
+</div>
+
+<div class="section">
+<h2>자동 갱신, 위젯과 알림</h2>
+<ul>
+<li><strong>자동 갱신</strong>은 Pro 이용자가 정류소 또는 내 출퇴근 화면을 보는 동안 기본 30초 간격으로 작동합니다. 통신 상태에 따라 더 걸릴 수 있습니다.</li>
+<li><strong>위젯</strong>은 노선·정류소 상세 화면에서 원하는 항목을 등록한 뒤 홈 화면에 추가하세요. 출퇴근 위젯은 내 출퇴근 목록을 사용합니다. 갱신 시점은 iOS가 결정하므로 마지막 확인 시각을 함께 보세요.</li>
+<li><strong>도착예정 알림</strong>은 마지막 조회 결과에 따라 울립니다. 첫차·지정 시각 알림은 설정한 시간 기준입니다. 실제 도착 시각과 차이가 있을 수 있습니다.</li>
+</ul>
+<p>알림이 오지 않으면 <strong>설정 → 알림 → 포항버스 노선</strong>에서 알림 허용 여부를 확인하세요. 앱의 <strong>예약 알림</strong>에서 예약을 확인하거나 왼쪽으로 밀어 취소할 수 있습니다.</p>
+</div>
+
+<div class="section">
+<h2>광고 설정과 문의</h2>
+<p>무료 이용 중 <strong>시내</strong> 탭 오른쪽 위에 손 모양의 <strong>개인정보 옵션</strong>이 보이면 광고 관련 선택을 변경할 수 있습니다. <a href="privacy.html#ads">광고 데이터와 동의 설정</a>을 확인하세요.</p>
+<div class="card">
+<p>문제가 계속되면 DGY creative lab에 이메일로 알려 주세요.</p>
+<p><a href="mailto:carpediem.jun7@gmail.com">carpediem.jun7@gmail.com</a></p>
+</div>
+<p>사용 중인 기기 모델, iOS와 앱 버전, 문제가 생긴 화면과 시각을 함께 적어 주세요. 화면을 첨부할 때는 개인 정보를 가리고, 비밀번호나 결제 정보는 보내지 마세요.</p>
+</div>
+<div class="footer">© 2026 DGY creative lab</div>
+</div></body>
+</html>
