@@ -30,6 +30,7 @@ code{background:#eef2ff;padding:2px 6px;border-radius:6px}
 <div class="section">
 <h2>버스 정보와 지도</h2>
 <p>앱은 기기에 저장한 노선과 정류소 목록에서 검색어를 찾습니다. 운행 정보를 갱신할 때는 공공데이터포털을 통해 국토교통부 <a href="https://www.data.go.kr/data/15098530/openapi.do">TAGO 버스 정보 서비스</a>에 도시 코드와 조회에 필요한 노선 또는 정류소 ID를 보냅니다. 이 과정에서 제공기관이 접속 IP 주소를 확인할 수 있습니다.</p>
+<p>2.14.0부터 앱은 <a href="https://www.data.go.kr/data/15098529/openapi.do">국토교통부 TAGO 버스노선정보</a>를 가공한 <a href="https://github.com/Junhyuk/pohang-bus-data">포항 노선·정류소 자료</a>의 변경 여부를 GitHub에서 확인하고 필요할 때 파일을 내려받습니다. 이 과정에서 GitHub와 파일 제공 서비스가 접속 IP 주소 등 통신 정보를 처리할 수 있습니다. 검색어, 즐겨찾기, 이용 횟수와 구독 내역은 노선 자료 업데이트 요청에 포함하지 않습니다.</p>
 <p>버스 위치와 도착예정은 조회 시점의 공공데이터에 기반합니다. 앱이 계산한 도착 시간은 추정치이며 실제 운행과 다를 수 있습니다.</p>
 <p>Apple 지도에서 열기를 선택하면 장소 이름과 좌표를 지도 앱에 전달합니다. 자세한 내용은 <a href="https://www.apple.com/kr/legal/privacy/data/ko/apple-maps/">Apple 지도 개인정보 안내</a>에서 확인하세요.</p>
 </div>
@@ -59,7 +60,7 @@ code{background:#eef2ff;padding:2px 6px;border-radius:6px}
 
 <div class="section">
 <h2>기기에 보관하는 정보와 삭제 방법</h2>
-<p>즐겨찾기, 출퇴근 목록, 알림 설정, 저장된 버스 정보와 무료 새로고침 사용량은 기기에 보관합니다. 2.13.0으로 업데이트하면 사용량 관리와 기능 개선을 위해 새로고침 결과, Pro 안내 표시와 구매 상태 변화 등의 횟수도 기기에서 집계합니다.</p>
+<p>즐겨찾기, 출퇴근 목록, 알림 설정, 저장된 버스 정보와 무료 실시간 조회 사용량은 기기에 보관합니다. 2.13.0부터는 사용량 관리와 기능 개선을 위해 새로고침 결과, Pro 안내 표시와 구매 상태 변화 등의 횟수도 기기에서 집계합니다.</p>
 <p>즐겨찾기는 별표를 다시 눌러 해제하세요. <strong>내 출퇴근</strong>과 <strong>예약 알림</strong>에서는 항목을 왼쪽으로 밀어 삭제하거나 취소할 수 있습니다. 기기에 저장된 앱 데이터를 지우려면 iOS에서 <strong>앱 삭제</strong>를 선택하세요.</p>
 <p>앱을 삭제해도 Apple 구독은 자동으로 취소되지 않습니다. Google, Apple 등 외부 서비스가 처리하는 정보의 보관 및 삭제에는 각 서비스의 정책이 적용됩니다.</p>
 </div>
@@ -71,7 +72,7 @@ code{background:#eef2ff;padding:2px 6px;border-radius:6px}
 <p><a href="mailto:carpediem.jun7@gmail.com">carpediem.jun7@gmail.com</a></p>
 </div>
 <p>문의하시면 회신 주소와 보내 주신 내용을 확인 및 답변에 사용합니다. 비밀번호나 결제 정보는 보내지 마세요.</p>
-<p class="small">변경 사항은 이 페이지에 안내합니다. 최종 수정일은 <time datetime="2026-12-16">2026년 12월 16일</time>입니다.</p>
+<p class="small">변경 사항은 이 페이지에 안내합니다. 최종 수정일은 <time datetime="2026-12-23">2026년 12월 23일</time>입니다.</p>
 </div>
 <div class="footer">© 2026 DGY creative lab</div>
 </div></body>
