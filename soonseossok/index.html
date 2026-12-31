@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>순서쏙 · 사진으로 외우는 순서</title>
+  <meta name="description" content="수업 노트, 요리법, 업무 절차를 내 사진으로 만드는 순서 퀴즈. 가려진 칸을 차례대로 누르고 헷갈린 구간만 다시 연습하세요. Android용 순서쏙입니다.">
+  <meta name="theme-color" content="#151ec5">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="순서쏙 · 사진으로 외우는 순서">
+  <meta property="og:description" content="내 사진 위에 순서를 표시하고 가려진 칸을 한 칸씩 맞혀 보세요.">
+  <meta property="og:image" content="https://junhyuk.github.io/soonseossok/assets/icon.png">
+  <meta property="og:url" content="https://junhyuk.github.io/soonseossok/">
+  <link rel="canonical" href="https://junhyuk.github.io/soonseossok/">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./quiz.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="순서쏙 처음으로"><img width="42" height="42" src="./assets/icon.png" alt="">순서쏙</a>
+      <nav aria-label="주요 메뉴">
+        <a href="#guide">사용법</a>
+        <a href="#plans">무료와 Pro</a>
+        <a href="/privacy/soonseossok/" class="policy-nav">개인정보처리방침</a>
+        <a href="#contact" class="contact-link">앱 문의</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="platform">
+            <svg viewBox="0 0 32 22" aria-hidden="true"><path fill="currentColor" d="M3 19a13 13 0 0 1 26 0Z"/><path d="M6 2l4 6m16-6-4 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><g fill="#151ec5"><circle cx="10" cy="14" r="1.3"/><circle cx="22" cy="14" r="1.3"/></g></svg>
+            Android <span>출시 예정</span>
+          </div>
+          <h1 id="hero-title">내 사진으로<br><em>순서를 외워요</em></h1>
+          <p>수업 노트부터 요리법, 업무 절차까지.<br>기억할 부분을 가리고 한 칸씩 눌러 보세요.<br>헷갈린 구간만 골라 다시 연습할 수 있어요.</p>
+          <a class="try" href="#demo">예제 풀어 보기
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </a>
+          <span class="free-note">광고와 회원가입 없이 무료로 시작해요.</span>
+        </div>
+        <div class="showcase">
+          <div class="orbits" aria-hidden="true"></div>
+          <svg class="swirl" viewBox="0 0 550 584" aria-hidden="true">
+            <path d="M133 93C19 98 10 199 74 198c54 0 43-85-17-24C1 232 74 326 175 296M378 416C580 407 554 229 480 254c-58 20-42 147 61 79" fill="none" stroke="white" stroke-width="2.5" stroke-dasharray="4 10" stroke-linecap="round" opacity=".58"/>
+            <path fill="#50f4c7" d="M437 56q3 28 26 32-23 2-26 30-5-28-28-30 23-4 28-32ZM488 46q2 14 14 16-12 2-14 16-3-14-15-16 12-2 15-16Z"/>
+            <path fill="white" d="M94 382q3 20 20 22-17 3-20 22-3-19-19-22 16-2 19-22Z"/>
+          </svg>
+          <div class="phone">
+            <img width="1080" height="1920" src="./assets/quiz.png" fetchpriority="high" alt="순서쏙의 물의 순환 퀴즈. 첫 번째 칸인 증발을 맞히고 다음 칸을 찾는 화면">
+          </div>
+          <div class="success" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>맞았어요!</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="wrap section practice" aria-labelledby="demo-title">
+      <div class="instructions">
+        <p class="eyebrow">물의 순환 · 예제 퀴즈</p>
+        <h2 id="demo-title">바닷물은 어떻게<br>다시 바다로 돌아올까요?</h2>
+        <p>물이 이동하는 순서대로 그림 속 파란 칸을 눌러 보세요. 틀려도 맞힌 칸은 열린 채로 남아요.</p>
+        <div class="progress-row"><progress max="4" value="0" aria-label="맞힌 칸"></progress><span id="count">0 / 4</span></div>
+        <p class="feedback" role="status" aria-live="polite" id="feedback">바닷물이 수증기로 변하는 그림부터 찾아보세요.</p>
+        <button type="button" class="reset" id="reset"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10A8 8 0 1 1 6 18M4 4v6h6"/></svg>처음부터 다시</button>
+      </div>
+      <div class="lesson">
+        <img width="1200" height="900" src="./assets/water.png" alt="물의 순환을 나타낸 네 그림">
+        <div class="tiles" role="group" aria-label="물의 순환 순서 맞히기">
+          <button type="button" aria-label="왼쪽 위, 수증기가 모여 구름이 되는 그림" data-step="응결"></button>
+          <button type="button" aria-label="오른쪽 위, 바다에서 수증기가 올라가는 그림" data-step="증발"></button>
+          <button type="button" aria-label="왼쪽 아래, 구름에서 비가 내리는 그림" data-step="강수"></button>
+          <button type="button" aria-label="오른쪽 아래, 강물이 바다로 흐르는 그림" data-step="지표 유출"></button>
+        </div>
+      </div>
+      <noscript>예제 퀴즈를 풀려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+    </section>
+
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div class="wrap section">
+        <p class="eyebrow">앱 사용법</p>
+        <h2 id="guide-title">내가 만든 문제로 한 칸씩</h2>
+        <div class="steps">
+          <article>
+            <span class="step">01</span>
+            <h3>사진에 순서를 표시해요</h3>
+            <p>사진을 찍거나 불러와 질문을 적어요. 외울 부분을 정답 순서대로 2~20칸 그리면 카드가 완성돼요.</p>
+            <a href="./assets/editor.png" aria-label="샌드위치 만들기 편집 화면 크게 보기"><img loading="lazy" width="1080" height="1920" src="./assets/editor.png" alt="샌드위치를 만드는 세 단계에 순서대로 사각형을 그린 편집 화면"></a>
+          </article>
+          <article>
+            <span class="step">02</span>
+            <h3>가려진 칸을 맞혀요</h3>
+            <p>기억한 순서대로 눌러 보세요. 문제를 다 풀면 첫 시도에 맞힌 칸 수와 헷갈린 구간 수가 보여요.</p>
+            <a href="./assets/result.png" aria-label="퀴즈 결과 화면 크게 보기"><img loading="lazy" width="1080" height="1920" src="./assets/result.png" alt="네 칸 중 세 칸을 첫 시도에 맞히고 한 구간에서 헷갈린 결과 화면"></a>
+          </article>
+          <article>
+            <span class="step">03</span>
+            <h3>막힌 구간만 다시 풀어요</h3>
+            <p>세 번째에서 막혔다면 두 번째 칸 다음에 무엇이 오는지 다시 연습해요. 한 번에 다 못 풀어도 이어 풀 수 있어요.</p>
+            <a href="./assets/retry.png" aria-label="틀린 구간 복습 화면 크게 보기"><img loading="lazy" width="1080" height="1920" src="./assets/retry.png" alt="앞에서 맞힌 칸을 보고 다음 칸을 고르는 틀린 구간 복습 화면"></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans" class="wrap section" aria-labelledby="plans-title">
+      <p class="eyebrow">무료와 Pro</p>
+      <h2 id="plans-title">어디까지 무료인가요?</h2>
+      <div class="plans">
+        <article>
+          <h3>기본 학습</h3>
+          <strong>무료</strong>
+          <p>카드 수 제한 없이 내 기기에 저장해요.</p>
+          <ul>
+            <li>사진 촬영과 선택, 질문과 순서 편집</li>
+            <li>순서 퀴즈와 중단한 문제 이어 풀기</li>
+            <li>이번 회차에 틀린 구간 다시 풀기</li>
+          </ul>
+        </article>
+        <article class="pro">
+          <h3>순서쏙 Pro</h3>
+          <strong>3,300원 <small>한국 출시 예정가</small></strong>
+          <p>구독 없이 한 번만 구매해요.</p>
+          <ul>
+            <li>기본 학습의 모든 기능</li>
+            <li>여러 카드의 오답을 최근에 틀린 순서로 연습</li>
+            <li>카드 1~30장으로 A4 문제지와 별도 정답지 PDF 만들기</li>
+          </ul>
+        </article>
+      </div>
+      <p class="price-note">최종 가격은 구매 시 Google Play에서 확인해 주세요. 같은 Google Play 계정으로 구매를 다시 확인할 수 있어요.</p>
+    </section>
+
+    <section class="care" aria-labelledby="privacy-title">
+      <div class="wrap care-inner">
+        <div>
+          <h2 id="privacy-title">학습 자료는 내 기기에</h2>
+          <p>학습용 사진과 풀이 기록을 개발자 서버에 올리지 않아요. 기기 간 동기화는 제공하지 않으며 앱을 삭제하면 앱 안의 자료도 사라져요. 직접 저장하거나 공유한 PDF는 앱 밖에 남을 수 있어요.</p>
+        </div>
+        <a class="policy" href="/privacy/soonseossok/">개인정보처리방침 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap footer-inner">
+      <div><strong>순서쏙</strong> <span>DGY Creative Lab</span></div>
+      <div><span>앱 문의</span> <a href="mailto:carpediem.jun7@gmail.com">carpediem.jun7@gmail.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
